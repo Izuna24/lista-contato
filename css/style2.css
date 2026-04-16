@@ -1,0 +1,141 @@
+body {
+    width: 100%;
+    
+    background-color: aqua;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    
+
+}
+
+h1 {
+    color: #222;
+    font-size: 50px;
+    text-shadow: 10px 5px 10px rgb(0, 0, 0);
+    margin: 20px;
+    
+}
+
+
+.lists-item__imagem img {
+    width: 120px;
+    border-radius: 50%;
+    display: flex;
+
+    float: left;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    margin: 10px;
+}
+
+.lista-item__contato {
+    padding-left: 10px;
+    display: flex;
+    height: 120px;
+
+    flex-direction: column;
+
+    align-items: flex-start;
+    justify-content: center;
+
+}
+
+.nome {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    font-size: 200%;
+}
+
+p {
+    
+    display: flex;
+    position: relative;
+    font-size: 120%;
+    margin: 5px;
+    left: 10px;
+
+}
+
+.lista-item__contato-email{
+    font-size: 22px;
+    color: #385555;}
+
+.lista-item__botoes {
+    opacity: 0;
+}
+
+.lista-item__botoes a img:hover{
+
+animation: crecer 0.5s infinite alternate;
+}
+li {
+    width: 100%;
+    height: 150px;
+    list-style-type: none;
+
+    border-bottom: solid;
+    border-width: 1px;
+}
+
+li:hover {
+    background-color: rgba(168, 168, 168, 0.519);
+}
+
+li:hover .lista-item__botoes {
+    opacity: 0.5;
+    display: flex;
+    justify-content: center;
+    position: relative;
+    top: -50px;
+    left: 180px;
+    gap: 16px;
+
+}
+li:hover .lists-item__imagem img{
+    width: 130px;
+    border-radius: 10px;
+}
+
+ul {
+    width: 600px;
+    height: 595px;
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(255, 255, 255);
+    border-style: solid;
+    box-shadow: 8px 10px 10px rgb(0, 0, 0);
+    border-width: 3px;
+    border-radius: 10px;
+    overflow-y: auto;
+    overflow-x: hidden;
+    padding: 0px;
+    margin: 0;
+
+}
+
+@keyframes crecer {
+   0%{
+    
+    width: 30px;
+    position: relative;
+    top: -5px;
+    
+    
+   }
+   50%{
+    width: 20px;
+    
+    
+   }
+   100%{
+     width: 30px;
+     position: relative;
+    top: -5px;
+   }
+}
